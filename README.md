@@ -14,6 +14,7 @@ A local Python / Flask / SQLite application for recording income, expenses and s
 | HTTP testing | [Endpoint verification guide](api-testing/README.md) |
 | SQL testing | [Read-only validation queries](sql-testing/finance-checks.sql) |
 | Automation | [Python regression and HTTP tests](https://github.com/AbelRamirez-git/finanzas-personales/tree/main/tests) |
+| Verified automated execution | [15 passing tests — 2026-11-27](docs/automated-run-2026-11-27.md) |
 | Continuous integration | [GitHub Actions runs](https://github.com/AbelRamirez-git/finanzas-personales/actions) |
 
 ## Status and evidence policy
